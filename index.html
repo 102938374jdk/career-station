@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<title>下一站生涯輔導站</title>
+<meta name="claude:search" content="給台灣國三與高三學生的生涯輔導網站。可以查全台高中職、五專、大學科系，看升學管道與時程，做興趣探索、班群模擬、決策平衡單、面試練習，並整理成會談單。國三和高三是兩個分開的版本，外觀像彩色鐵道路線圖。">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">跳到主要內容</a>
+<header>
+  <a class="logo" href="#home"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 34V20q0-6 6-8l14-6M8 24q0 0 6 0h18" fill="none" stroke="currentColor" stroke-width="4"/><circle cx="8" cy="33" r="5"/><circle cx="31" cy="6" r="5"/><circle cx="33" cy="24" r="5"/></svg>下一站</a>
+  <nav id="nav" aria-label="四個步驟"></nav>
+  <span id="badge"></span>
+  <a class="tch" href="#teacher">回老師專區</a>
+</header>
+<main id="main" tabindex="-1"><p class="band">載入中……若一直停在這裡，請確認整個資料夾都有一起複製。</p></main>
+<div id="bar" hidden></div>
+<div id="toast" role="status" aria-live="polite"></div>
+<footer class="band">
+  <div><b>下一站生涯輔導站</b><p>給國三、高三學生自己探索，也給老師和家長一起討論。資料核對日：<span id="chk"></span>。日期和規定以各校、各委員會當年簡章為準。</p></div>
+  <p><a href="#all">更多工具與搜尋</a><a href="#help">求助專線</a><a href="#sources">資料來源</a><a href="#gate">換身分</a><button id="font" type="button" aria-label="切換字級">字級 <span>中</span></button></p>
+</footer>
+<script src="js/data.js"></script>
+<script src="js/content.js"></script>
+<script src="js/intro.js"></script>
+<script src="js/special.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
